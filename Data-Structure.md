@@ -1,0 +1,7 @@
+WIP Database structure
+
+```javascript
+{
+  
+}
+```
